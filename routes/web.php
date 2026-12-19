@@ -7,8 +7,10 @@ Route::get('/', function () {
 
 });
 
-   Route::get('/hello', function () {
-    return view('hello', ['nama' => 'Agus Sugianto']);
+   Route::get('/hello', function ()
+    {
+    return view('hello', [
+        'nama' => 'Agus Sugianto',
+        'goal' => 'Membangun aplikasi web lebih rapih dan terstruktur dengan arsitektur MVC'
+    ]);
 });
-
-
