@@ -6,7 +6,6 @@
         <x-nav-link route="dashboard">Dashboard</x-nav-link>
         <x-nav-link route="inventory.index" active="inventory.*">Stok Barang</x-nav-link>
 
-        <!-- Tugas pertemuan 2 -->
         <li class="text-uppercase text-secondary small fw-semibold mt-3 mb-1 px-3">
             MASTER DATA
         </li>

@@ -1,7 +1,6 @@
 @extends('layouts.app')
 @section('title', 'Dashboard')
 @section('content')
-    {{-- <h3 class="mb-4">Dashboard</h3> --}}
     <x-page-header title="Dashboard" subtitle="Ringkasan data Inventori" />
     <div class="row g-3">
         <div class="col-md-3">

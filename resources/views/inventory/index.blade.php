@@ -1,8 +1,6 @@
 @extends('layouts.app')
 @section('title', 'Stok Barang')
 @section('content')
-    {{-- <h3 class="mb-3">Stok Barang</h3> --}}
-
     <x-page-header title="Stok Barang" subtitle="Daftar Stok Barang" />
 
     <form method="GET" class="row g-2 mb-3">
